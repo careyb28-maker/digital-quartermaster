@@ -14,6 +14,8 @@ green **FRIENDLY** contacts with their name. Anything not on the roster is a red
 
 ## Preview
 
+![Digital Quartermaster scope in action](docs/scope-demo.gif)
+
 The scope, own ship (`YOU`) at center, friendlies green, skunks red with a
 scrambled id:
 
@@ -30,11 +32,6 @@ scrambled id:
   (F) friendly    S skunk (scrambled)    q quit
   contacts: 4   skunks: 2   03:14:07Z
 ```
-
-> Prefer a moving picture? Run the demo and drop a recording in as
-> `docs/scope-demo.gif` — this section renders it automatically:
->
-> <!-- ![scope demo](docs/scope-demo.gif) -->
 
 ## How it works
 
