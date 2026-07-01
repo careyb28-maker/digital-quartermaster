@@ -12,6 +12,32 @@ green **FRIENDLY** contacts with their name. Anything not on the roster is a red
 > opponents, websites, and anything out on the internet are over the horizon and
 > invisible to it — that's by design.
 
+## Preview
+
+The scope, own ship (`YOU`) at center, friendlies green, skunks red with a
+scrambled id:
+
+```
+             == DIGITAL QUARTERMASTER . SCOPE ==
+
+                        000
+                 .              . S-1C0
+            270      (F) Router          090
+                 .        YOU        (F) My-Laptop
+            . S-9F3A               .
+                        180
+
+  (F) friendly    S skunk (scrambled)    q quit
+  contacts: 4   skunks: 2   03:14:07Z
+```
+
+> Prefer a moving picture? Run the demo and drop a recording in as
+> `docs/scope-demo.gif` — this section renders it automatically:
+>
+> <!-- ![scope demo](docs/scope-demo.gif) -->
+
+## How it works
+
 ## How it works
 
 Every device on a LAN constantly announces itself:
