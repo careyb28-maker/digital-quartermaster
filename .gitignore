@@ -1,0 +1,11 @@
+# Python virtual environment (recreate with requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Your real network data — never publish this
+roster.local.json
+*.local.json
+
+# macOS cruft
+.DS_Store
